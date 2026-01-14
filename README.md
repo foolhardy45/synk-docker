@@ -36,7 +36,6 @@ Ensuite, ouvrez le fichier `.env` qui vient d'être créé et remplissez les val
 POSTGRES_USER=postgres
 POSTGRES_PASSWORD=root
 POSTGRES_DB=synk
-POSTGRES_DB=synk
 PORT_BDD=5432
 PORT_BACK=8080
 PORT_FRONT=80
