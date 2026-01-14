@@ -1,0 +1,35 @@
+services:
+  db_postgres:
+    image: postgres:15
+    container_name: container_bdd
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}      
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data 
+
+  backend:
+    build: ./BUT3_2026_SAES5_SYNK-API
+    container_name: container_backend
+    ports:
+      - "${PORT_BACK}:8080"
+    depends_on:
+      - db_postgres
+    environment:
+      SPRING_DATASOURCE_USERNAME: ${POSTGRES_USER}
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD}
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db_postgres:5432/${POSTGRES_DB}
+
+  frontend:
+    build: ./BUT3_2026_SAES5_SYNK-FRONT
+    container_name: container_frontend
+    ports:
+      - "${PORT_FRONT}:80"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
