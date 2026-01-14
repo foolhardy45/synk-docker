@@ -32,7 +32,7 @@ cp .env.template .env
 ```
 
 Ensuite, ouvrez le fichier `.env` qui vient d'être créé et remplissez les valeurs manquantes (mots de passe, etc.) après le signe =.
-```
+```properties
 POSTGRES_USER=postgres
 POSTGRES_PASSWORD=root
 POSTGRES_DB=synk
@@ -40,6 +40,15 @@ POSTGRES_DB=synk
 PORT_BDD=5432
 PORT_BACK=8080
 PORT_FRONT=80
+
+MAIL_HOST=smtp.gmail.com
+MAIL_PORT=587
+MAIL_USERNAME=mon-email@gmail.com
+MAIL_PASSWORD=mon-mot-de-passe-application
+MAIL_SMTP_AUTH=true
+MAIL_SMTP_STARTTLS_ENABLE=true
+MAIL_SMTP_STARTTLS_REQUIRED=true
+MAIL_SMTP_SSL_TRUST=*
 ```
 ## 3. Démarrage
 Une fois les dossiers présents et le fichier `.env` rempli, lancez :
