@@ -60,6 +60,18 @@ Une fois le démarrage terminé :
 * Application Web : http://localhost:VOTRE_PORT_FRONT (ou le port choisi dans le .env)
 * API Swagger : http://localhost:VOTRE_PORT_BACK/swagger-ui.html
 * Base de données : localhost:VOTRE_PORT_BDD
+---
+
+## Contexte & contribution
+
+Projet réalisé en équipe dans le cadre de la SAÉ S5 — BUT3 Informatique, IUT de Montreuil.
+
+**Mon rôle :** Mise en place de la conteneurisation complète du projet (Dockerfiles, docker-compose, configuration des services).
+
+### Repos liés
+
+- [synk-front](https://github.com/tayrell/synk-front) — Frontend Angular
+- [synk-api](https://github.com/tayrell/synk-api) — Backend Spring Boot
 
 
 
